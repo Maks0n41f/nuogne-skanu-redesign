@@ -26,6 +26,7 @@
   <div class="hdr-in">
     <a class="logo" href="./" aria-label="Nuognē skanu – pradinis"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo.svg" alt="Nuognē skanu"></a>
     <nav class="nav" aria-label="Pagrindinė navigacija">
+      <a href="./" aria-current="page">Pradžia</a>
       <a href="kategorija/tortai/">Tortai</a>
       <a href="kategorija/desertai/">Desertai</a>
       <a href="kategorija/kaledos/">Kalėdos</a>
@@ -41,6 +42,7 @@
   <div class="progress"></div>
 </header>
 <nav class="mnav" aria-label="Mobili navigacija">
+  <a href="./">Pradžia</a>
   <a href="kategorija/tortai/">Tortai</a>
   <a href="kategorija/desertai/">Desertai</a>
   <a href="kategorija/kaledos/">Kalėdos</a>
@@ -300,6 +302,8 @@ function finish(){ if(done)return; done=true; bar.style.transform='scaleX(1)';
   setTimeout(()=>{loader.classList.add('out');root.classList.add('go');setTimeout(()=>loader.remove(),1200)},motionOK()?350:0); }
 addEventListener('gl:ready',()=>{glReady=true;setBar();if(winReady)finish()});
 addEventListener('load',()=>{winReady=true;setBar();if(glReady||root.classList.contains('no-gl'))finish()});
+let seen=false;try{seen=sessionStorage.getItem('ns-seen')==='1';sessionStorage.setItem('ns-seen','1')}catch(e){}
+if(seen){loader.style.transition='none';loader.classList.add('out');finish();}
 setTimeout(finish,3500); setBar();
 
 /* ---- cart badge (cart lives in localStorage, see js/site.js) ---- */

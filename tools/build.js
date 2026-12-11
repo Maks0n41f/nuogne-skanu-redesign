@@ -68,7 +68,7 @@ const I = {
   clock: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4l3 2"/></svg>'
 };
 const NAV = [
-  ['Tortai', 'kategorija/tortai/'], ['Desertai', 'kategorija/desertai/'], ['Kalėdos', 'kategorija/kaledos/'],
+  ['Pradžia', ''], ['Tortai', 'kategorija/tortai/'], ['Desertai', 'kategorija/desertai/'], ['Kalėdos', 'kategorija/kaledos/'],
   ['Šventės', 'sventes/'], ['Vestuvės', 'vestuves/'], ['Verslui', 'verslui/'], ['Kontaktai', 'kontaktai/']
 ];
 

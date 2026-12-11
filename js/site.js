@@ -2,6 +2,7 @@
 (function(){
 'use strict';
 const root=document.documentElement, BASE=root.dataset.base||'';
+try{sessionStorage.setItem('ns-seen','1')}catch(e){}
 const $=(s,c)=>(c||document).querySelector(s), $$=(s,c)=>[...(c||document).querySelectorAll(s)];
 const motionOK=()=>!root.classList.contains('rm');
 const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
