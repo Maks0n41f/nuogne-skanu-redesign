@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="lt" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Užsakymas – Nuognē skanu</title>
+<meta name="description" content="Užpildykite užklausą ir gaukite pasiūlymą.">
+<meta name="theme-color" content="#0e3a3f">
+<link rel="icon" href="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo.svg">
+<script>(function(){var d=document.documentElement;d.classList.add('js','go');try{if(localStorage.getItem('site-motion')==='off'||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('rm')}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="sub">
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="../" aria-label="Nuognē skanu – pradinis"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo.svg" alt="Nuognē skanu"></a>
+    <nav class="nav" aria-label="Pagrindinė navigacija">
+      <a href="../kategorija/tortai/">Tortai</a>
+      <a href="../kategorija/desertai/">Desertai</a>
+      <a href="../kategorija/kaledos/">Kalėdos</a>
+      <a href="../sventes/">Šventės</a>
+      <a href="../vestuves/">Vestuvės</a>
+      <a href="../verslui/">Verslui</a>
+      <a href="../kontaktai/">Kontaktai</a>
+    </nav>
+    <a class="cart-l" href="../krepselis/" aria-label="Krepšelis"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h12l-1 11H5L4 6z"/><path d="M7 6V5a3 3 0 0 1 6 0v1"/></svg><b>0</b></a>
+    <a class="btn btn-fill btn-sm magnetic" href="../uzsakymas/"><span>Užsakymas</span></a>
+    <button class="burger" aria-label="Meniu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+  <div class="progress"></div>
+</header>
+<nav class="mnav" aria-label="Mobili navigacija">
+  <a href="../kategorija/tortai/">Tortai</a>
+  <a href="../kategorija/desertai/">Desertai</a>
+  <a href="../kategorija/kaledos/">Kalėdos</a>
+  <a href="../sventes/">Šventės</a>
+  <a href="../vestuves/">Vestuvės</a>
+  <a href="../verslui/">Verslui</a>
+  <a href="../kontaktai/">Kontaktai</a>
+  <a href="../krepselis/">Krepšelis</a>
+  <a href="../uzsakymas/"><em>Užsakymas →</em></a>
+</nav>
+
+<main>
+<section class="wrap ph" style="grid-template-columns:1fr;padding-bottom:2.4rem">
+  <div><nav class="crumbs" aria-label="Kelias"><span aria-current="page">Pradžia</span><span aria-hidden="true">/</span><span aria-current="page">Užsakymas</span></nav><span class="eyebrow">Užklausos forma</span><h1 class="split">Papasakokite apie <em>savo šventę</em></h1><p class="ph-lead" data-rv>Užpildykite užklausą ir gaukite pasiūlymą. Atsakysime kuo greičiau.</p></div>
+</section>
+<section class="wrap form-grid">
+  <aside class="form-aside" data-rv>
+    <div class="clist">
+      <a class="cbox" href="tel:+37060058363"><small>Skubiai? Skambinkite</small><b>+370 600 58 363</b></a>
+      <div class="cbox"><small>Desertinė</small><b>Rotušės a. 16, Kretinga</b></div>
+    </div>
+    <img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230722_105428.jpg" alt="" loading="lazy">
+  </aside>
+  <div>
+    <form class="oform" id="oform" novalidate>
+      <div><label class="fl" for="f-name">Vardas *</label><input id="f-name" name="vardas" autocomplete="given-name" required><span class="err">Įveskite vardą</span></div>
+      <div><label class="fl" for="f-sur">Pavardė</label><input id="f-sur" name="pavarde" autocomplete="family-name"></div>
+      <div><label class="fl" for="f-mail">El. paštas *</label><input id="f-mail" name="el_pastas" type="email" autocomplete="email" required><span class="err">Įveskite teisingą el. paštą</span></div>
+      <div><label class="fl" for="f-tel">Tel. numeris *</label><input id="f-tel" name="telefonas" type="tel" autocomplete="tel" required><span class="err">Įveskite telefono numerį</span></div>
+      <div><label class="fl" for="f-date">Šventės data *</label><input id="f-date" name="data" type="date" required><span class="err">Pasirinkite datą</span></div>
+      <div><label class="fl" for="f-time">Laikas</label><input id="f-time" name="laikas" type="time"></div>
+      <fieldset class="full"><legend>Pageidaujami desertai</legend><div class="pills"><label><input type="checkbox" name="desertai" value="Tortai"><span>Tortai</span></label><label><input type="checkbox" name="desertai" value="Macarons"><span>Macarons</span></label><label><input type="checkbox" name="desertai" value="Individualūs desertai"><span>Individualūs desertai</span></label><label><input type="checkbox" name="desertai" value="Keksiukai"><span>Keksiukai</span></label><label><input type="checkbox" name="desertai" value="Sausainiai"><span>Sausainiai</span></label><label><input type="checkbox" name="desertai" value="Graikiški desertai"><span>Graikiški desertai</span></label><label><input type="checkbox" name="desertai" value="Cake pops"><span>Cake pops</span></label><label><input type="checkbox" name="desertai" value="Kalėdiniai desertai"><span>Kalėdiniai desertai</span></label></div></fieldset>
+      <div><label class="fl" for="f-taste">Skonis (tortui)</label><input id="f-taste" name="skonis" list="tastes"><datalist id="tastes"><option value="Gaivus su raudonų uogų įdaru"><option value="Pistacija avietė"><option value="Medaus su pasiflorų džemu"><option value="Snickers"><option value="Šokoladinis su vyšniomis"><option value="Napoleonas"></datalist></div>
+      <div><label class="fl" for="f-guests">Svečių sk. (tortui)</label><input id="f-guests" name="svečiai" type="number" min="1" inputmode="numeric"></div>
+      <div><label class="fl" for="f-kg">Torto svoris (tortui)</label><input id="f-kg" name="svoris" placeholder="pvz. 3 kg"></div>
+      <fieldset><legend>Ar reikalingas pristatymas?</legend><div class="pills"><label><input type="radio" name="pristatymas" value="Taip"><span>Taip</span></label><label><input type="radio" name="pristatymas" value="Ne" checked><span>Ne</span></label></div></fieldset>
+      <div class="full"><label class="fl" for="f-info">Papildoma informacija</label><textarea id="f-info" name="info" placeholder="Dekoras, spalvos, užrašas, alergijos…"></textarea></div>
+      <div class="full"><label class="fl" for="f-file">Prisegti paveikslėlį</label><input id="f-file" name="paveikslelis" type="file" accept="image/*" style="padding-top:.9rem"></div>
+      <div class="cart-sum" data-cartsum hidden></div>
+      <button class="btn btn-fill magnetic" type="submit"><span>Pateikti užklausą <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></button>
+      <p class="demo-note">Tai dizaino koncepcija: užklausa niekur nesiunčiama. Norėdami užsisakyti, skambinkite +370 600 58 363.</p>
+    </form>
+    <div class="done" id="odone" role="status" aria-live="polite"><svg viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="36" cy="36" r="33" stroke-opacity=".25"/><path d="M22 37l10 10 19-21"/></svg><h2>Ačiū, <em data-o="name">!</em></h2><p>Jūsų užklausa paruošta. Kadangi tai dizaino koncepcija, ji niekur neišsiųsta — tikrame puslapyje konditerės susisiektų su Jumis ir pateiktų pasiūlymą.</p><a class="btn btn-line" href="../"><span>Grįžti į pradžią</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo-baltas.svg" alt="Nuognē skanu">
+        <p style="max-width:22rem;margin-top:1.4rem">Šeimos desertinė su žemaitišku ir graikišku akcentu. Tavo saldi tradicija — Kretingoje.</p>
+      </div>
+      <div><h4>Naršyti</h4><ul>
+        <li><a href="../kategorija/tortai/">Tortai</a></li>
+        <li><a href="../kategorija/desertai/">Desertai</a></li>
+        <li><a href="../sventes/">Šventės</a></li>
+        <li><a href="../vestuves/">Vestuvės</a></li>
+        <li><a href="../verslui/">Verslui</a></li>
+        <li><a href="../kontaktai/">Kontaktai</a></li>
+      </ul></div>
+      <div><h4>Draugaukime</h4><ul>
+        <li><a href="https://www.facebook.com/nuogneskanu/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/nuogne.skanu/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://maps.google.com/?cid=9034733087186745459" target="_blank" rel="noopener">Atsiliepimai</a></li>
+        <li><a href="../krepselis/">Krepšelis</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-big" aria-hidden="true">Nuogn<span class="mac">e</span> skanu</div>
+    <div class="foot-bot"><span>Visos teisės saugomos © 2026</span><a href="../privatumas/">Privatumo politika</a></div>
+    <p class="concept">Dizaino koncepcija — ne oficiali Nuognē skanu svetainė. Užsakymai čia nepriimami.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="../js/site.js"></script>
+</body>
+</html>
