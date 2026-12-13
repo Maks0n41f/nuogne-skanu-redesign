@@ -7,16 +7,13 @@
 <meta name="description" content="Kaip ši koncepcinė svetainė elgiasi su duomenimis.">
 <meta name="theme-color" content="#0e3a3f">
 <link rel="icon" href="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo.svg">
-<script>(function(){var d=document.documentElement;d.classList.add('js','go');try{if(localStorage.getItem('site-motion')==='off'||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('rm')}catch(e){}})();</script>
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('rm')}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/pages.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400,100&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/inner.css">
 </head>
 <body class="sub">
-<div class="grain" aria-hidden="true"></div>
-<div class="glow" aria-hidden="true"></div>
 
 <header class="hdr">
   <div class="hdr-in">
@@ -32,10 +29,9 @@
       <a href="../kontaktai/">Kontaktai</a>
     </nav>
     <a class="cart-l" href="../krepselis/" aria-label="Krepšelis"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h12l-1 11H5L4 6z"/><path d="M7 6V5a3 3 0 0 1 6 0v1"/></svg><b>0</b></a>
-    <a class="btn btn-fill btn-sm magnetic" href="../uzsakymas/"><span>Užsakymas</span></a>
+    <a class="btn btn-fill btn-sm" href="../uzsakymas/">Užsakymas</a>
     <button class="burger" aria-label="Meniu" aria-expanded="false"><i></i><i></i></button>
   </div>
-  <div class="progress"></div>
 </header>
 <nav class="mnav" aria-label="Mobili navigacija">
   <a href="../">Pradžia</a>
@@ -47,16 +43,23 @@
   <a href="../verslui/">Verslui</a>
   <a href="../kontaktai/">Kontaktai</a>
   <a href="../krepselis/">Krepšelis</a>
-  <a href="../uzsakymas/"><em>Užsakymas →</em></a>
+  <a href="../uzsakymas/">Užsakymas</a>
 </nav>
 
 <main>
-<section class="wrap ph" style="grid-template-columns:1fr;padding-bottom:1rem"><div><nav class="crumbs" aria-label="Kelias"><span aria-current="page">Pradžia</span><span aria-hidden="true">/</span><span aria-current="page">Privatumo politika</span></nav><span class="eyebrow">Privatumas</span><h1 class="split">Privatumo <em>politika</em></h1></div></section>
-<section class="wrap plain">
+<section class="wrap ph ph-solo">
+  <div>
+    <nav class="crumbs" aria-label="Kelias"><span aria-current="page">Pradžia</span><span aria-hidden="true">/</span><span aria-current="page">Privatumo politika</span></nav>
+    <h1>Privatumo politika</h1>
+    
+    
+  </div>
+  
+</section><section class="wrap plain">
   <p>Ši svetainė yra dizaino koncepcija, o ne oficiali Nuognē skanu svetainė. Ji nerenka, nesaugo ir niekam neperduoda Jūsų asmens duomenų.</p>
   <h2>Krepšelis</h2><p>Į krepšelį įdėti produktai saugomi tik Jūsų naršyklėje (localStorage) ir niekur nesiunčiami. Juos galite ištrinti išvalę krepšelį arba naršyklės duomenis.</p>
   <h2>Užklausos forma</h2><p>Formoje įvesti duomenys niekur neišsiunčiami — po pateikimo tik parodomas patvirtinimas šiame puslapyje.</p>
-  <h2>Trečiosios šalys</h2><p>Šriftai įkeliami iš Google Fonts, animacijų biblioteka — iš jsDelivr, o nuotraukos — iš nuogneskanu.lt. Šios paslaugos gali matyti Jūsų IP adresą, kaip ir lankantis bet kurioje svetainėje.</p>
+  <h2>Trečiosios šalys</h2><p>Šriftai įkeliami iš Google Fonts, o nuotraukos — iš nuogneskanu.lt. Šios paslaugos gali matyti Jūsų IP adresą, kaip ir lankantis bet kurioje svetainėje.</p>
   <p>Oficiali Nuognē skanu privatumo politika pateikta jų svetainėje.</p>
 </section>
 </main>
@@ -66,7 +69,7 @@
     <div class="foot-grid">
       <div>
         <img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo-baltas.svg" alt="Nuognē skanu">
-        <p style="max-width:22rem;margin-top:1.4rem">Šeimos desertinė su žemaitišku ir graikišku akcentu. Tavo saldi tradicija — Kretingoje.</p>
+        <p>Šeimos desertinė su žemaitišku ir graikišku akcentu. Tavo saldi tradicija — Kretingoje.</p>
       </div>
       <div><h4>Naršyti</h4><ul>
         <li><a href="../kategorija/tortai/">Tortai</a></li>
@@ -89,8 +92,6 @@
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="../js/site.js"></script>
 </body>
 </html>
