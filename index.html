@@ -5,26 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nuognē skanu – Tavo saldi tradicija</title>
 <meta name="description" content="Šeimos desertinė Kretingoje. Išskirtinio skonio rankų darbo desertai, autentiški graikiški kepiniai ir proginiai tortai.">
-<script>(function(){var d=document.documentElement;d.classList.add('js');try{if(localStorage.getItem('site-motion')==='off'||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('rm')}catch(e){}})();</script>
+<meta name="theme-color" content="#16202E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/pages.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400,100&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<script>(function(){var d=document.documentElement;d.classList.add('js');
+try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('rm');if(sessionStorage.getItem('ns-seen')==='1')d.classList.add('seen');sessionStorage.setItem('ns-seen','1')}catch(e){}})();</script>
+<link rel="preload" as="image" href="https://nuogneskanu.lt/wp-content/uploads/2026/11/114-scaled1.webp">
+<link rel="stylesheet" href="css/home.css">
 </head>
 <body>
 
-<div class="loader" aria-hidden="true"><div class="loader-in">
+<div class="loader" aria-hidden="true">
   <img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo-baltas.svg" alt="">
-  <div class="loader-bar"><i></i></div><small>Kepame…</small>
-</div></div>
-<div class="grain" aria-hidden="true"></div>
-<div class="glow" aria-hidden="true"></div>
-<div id="gl-wrap" aria-hidden="true"><canvas id="gl"></canvas></div>
+  <div class="loader-bar"><i></i></div>
+</div>
 
 <header class="hdr">
   <div class="hdr-in">
-    <a class="logo" href="./" aria-label="Nuognē skanu – pradinis"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo.svg" alt="Nuognē skanu"></a>
+    <a class="logo" href="./" aria-label="Nuognē skanu – pradinis"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/nuogne-logo-baltas.svg" alt="Nuognē skanu"></a>
     <nav class="nav" aria-label="Pagrindinė navigacija">
       <a href="./" aria-current="page">Pradžia</a>
       <a href="kategorija/tortai/">Tortai</a>
@@ -36,10 +35,9 @@
       <a href="kontaktai/">Kontaktai</a>
     </nav>
     <a class="cart-l" href="krepselis/" aria-label="Krepšelis"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h12l-1 11H5L4 6z"/><path d="M7 6V5a3 3 0 0 1 6 0v1"/></svg><b>0</b></a>
-    <a class="btn btn-fill btn-sm magnetic" href="uzsakymas/"><span>Užsakymas</span></a>
+    <a class="btn btn-fill btn-sm" href="uzsakymas/">Užsakymas</a>
     <button class="burger" aria-label="Meniu" aria-expanded="false"><i></i><i></i></button>
   </div>
-  <div class="progress"></div>
 </header>
 <nav class="mnav" aria-label="Mobili navigacija">
   <a href="./">Pradžia</a>
@@ -51,204 +49,133 @@
   <a href="verslui/">Verslui</a>
   <a href="kontaktai/">Kontaktai</a>
   <a href="krepselis/">Krepšelis</a>
-  <a href="uzsakymas/"><em>Užsakymas →</em></a>
+  <a href="uzsakymas/">Užsakymas</a>
 </nav>
 
 <main>
 <!-- HERO -->
-<section class="hero wrap" id="top">
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <span class="eyebrow fade-up d1">Šeimos desertinė Kretingoje</span>
-      <h1 aria-label="Tavo saldi tradicija">
-        <span class="l"><span>Tavo</span></span>
-        <span class="l"><span><em>saldi</em></span></span>
-        <span class="l"><span>tradicija</span></span>
-      </h1>
-      <p class="hero-lead fade-up d2">Išskirtinio skonio rankų darbo desertai ir autentiški graikiški kepiniai. Gimtadienio, krikštynų, vestuviniai ir kiti proginiai tortai.</p>
-      <div class="hero-cta fade-up d3">
-        <a class="btn btn-fill magnetic" href="uzsakymas/"><span>Užsakyti tortą <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></a>
-        <a class="btn btn-line magnetic" href="kategorija/kaledos/"><span>Šventinis asortimentas</span></a>
-      </div>
-    </div>
-  </div>
-  <div class="chip c1 fade-up d4" aria-hidden="true"><i>✦</i>Rankų darbo</div>
-  <div class="hero-meta fade-up d4">
-    <div class="facts">
-      <div><b>Rotušės a. 16</b>Kretinga</div>
-      <div><b>I–VI 8–19 · VII 10–17</b>Darbo laikas</div>
-      <div><b>4.9 ★ Google</b>63 atsiliepimai</div>
-    </div>
-    <div class="scroll-cue"><i></i>Slinkite</div>
+<section class="hero" id="top">
+  <div class="hero-bg"><img src="https://nuogneskanu.lt/wp-content/uploads/2026/11/114-scaled1.webp" alt="Nuognē skanu komanda prie šventinio desertų stalo" fetchpriority="high"></div>
+  <h1 aria-label="Graikiški desertai ir tortai Kretingoje">
+    <span class="l"><span>Graikiški desertai</span></span>
+    <span class="l"><span>ir tortai Kretingoje</span></span>
+  </h1>
+  <div class="hero-side">
+    <p class="hero-lead">Šeimos desertinė ir kepyklėlė Rotušės aikštėje. Proginiai tortai pagal užsakymą.</p>
+    <a class="btn btn-fill" href="uzsakymas/">Užsakyti tortą</a>
   </div>
 </section>
-
-<!-- STORY -->
-<section class="story" id="story" aria-label="Kaip gimsta putėsinis tortas">
-  <div class="story-pin wrap">
-    <div class="story-copy">
-      <span class="eyebrow">Prancūziškas putėsinis tortas</span>
-      <h2 class="split">Sluoksnis po <em>sluoksnio.</em></h2>
-      <p class="story-intro">Kiekvienas sluoksnis gaminamas atskirai ir užšaldomas — tik taip gimsta tobula tekstūra ir skonis, kurį prisiminsite ilgai.</p>
-      <ol class="steps">
-        <li class="step on"><h3><small>01</small>Biskvitas</h3><p><span>Kepamas purus biskvitas — kiekvieno torto pamatas.</span></p></li>
-        <li class="step"><h3><small>02</small>Traškus sluoksnis</h3><p><span>Paruošiamas traškus sluoksnis, suteikiantis tekstūros kontrastą.</span></p></li>
-        <li class="step"><h3><small>03</small>Uogų įdaras</h3><p><span>Verdamas vaisių ar uogų įdaras — sodrus, gaivus, tikras.</span></p></li>
-        <li class="step"><h3><small>04</small>Putėsiai</h3><p><span>Paruošiami lengvi putėsiai ir surenkama galutinė torto konstrukcija, kuri vėl užšaldoma.</span></p></li>
-        <li class="step"><h3><small>05</small>Glazūra ir puošyba</h3><p><span>Tortas padengiamas blizgia glazūra arba šokoladiniu veliūru ir papuošiamas.</span></p></li>
-      </ol>
-    </div>
-    <div class="layer-tag" aria-hidden="true">01</div>
-    <div class="callout" id="callout" aria-hidden="true"><i class="cl-dot"></i><i class="cl-line"></i><div class="cl-lbl"></div></div>
-  </div>
-</section>
-
-<div class="solid">
-<!-- MARQUEE -->
-<div class="marquee" aria-hidden="true"><div class="marquee-track">
-  <span>Tortai</span><span>Macarons</span><span>Graikiški desertai</span><span>Keksiukai</span><span>Cake pops</span><span>Putėsiniai tortai</span><span>Sausainiai</span>
-  <span>Tortai</span><span>Macarons</span><span>Graikiški desertai</span><span>Keksiukai</span><span>Cake pops</span><span>Putėsiniai tortai</span><span>Sausainiai</span>
-</div></div>
 
 <!-- PRODUCTS -->
-<section class="prod" id="produktai">
-  <div class="prod-pin">
-    <div class="prod-track" id="ptrack" tabindex="0" aria-label="Produktų kategorijos">
-      <div class="pc-intro">
-        <span class="eyebrow">Asortimentas</span>
-        <h2 class="split">Mūsų <em>produktai</em></h2>
-        <p>Visi desertai gaminami tik iš aukščiausios kokybės natūralių ingredientų. Nuolat kuriame ir sekame pasaulines konditerijos tendencijas.</p>
-        <a class="btn btn-line magnetic" href="kategorija/desertai/"><span>Visi desertai <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></a>
-        <div class="pc-hint" aria-hidden="true">Braukite į šoną <i></i></div>
-      </div>
-      <a class="pc" href="kategorija/tortai/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230722_105428.jpg" alt="Tortai" loading="lazy"></div><span class="pc-n">01 / 10</span><div class="pc-cap"><h3>Tortai</h3><p>Individualaus dizaino ir skonio proginiai tortai.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/macarons/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/received_10790935432960101000.jpg" alt="Macarons" loading="lazy"></div><span class="pc-n">02 / 10</span><div class="pc-cap"><h3>Macarons</h3><p>Mažiau cukraus, belgiškas šokoladas, prancūziškos vaisių tyrės.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/individualus-desertai/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20231115_115923.jpg" alt="Individualūs desertai" loading="lazy"></div><span class="pc-n">03 / 10</span><div class="pc-cap"><h3>Individualūs desertai</h3><p>Prancūziški putėsiniai pyragaičiai — lyg maži tortai.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/keksiukai/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2025/06/IMG-37d50ec9fe0509cff2072f156020f24c-V-768x1024-1.jpg" alt="Keksiukai" loading="lazy"></div><span class="pc-n">04 / 10</span><div class="pc-cap"><h3>Keksiukai</h3><p>Žaismingi ir beprotiškai skanūs — bet kuriai progai.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/sausainiai/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/signal-2024-01-23-20-28-27-5211000.jpg" alt="Sausainiai" loading="lazy"></div><span class="pc-n">05 / 10</span><div class="pc-cap"><h3>Sausainiai</h3><p>Keto sausainiai be kvietinių miltų ir be cukraus.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/graikiski-desertai/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20231216_145734.jpg" alt="Graikiški desertai" loading="lazy"></div><span class="pc-n">06 / 10</span><div class="pc-cap"><h3>Graikiški desertai</h3><p>Tradiciniai receptai, kuriuos išpildo ilgus metus Graikijoje dirbusi mūsų konditerė.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/tortai/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2025/06/IMG_20240503_102359-1.jpg" alt="Putėsiniai tortai" loading="lazy"></div><span class="pc-n">07 / 10</span><div class="pc-cap"><h3>Putėsiniai tortai</h3><p>Sluoksniuoti, užšaldyti ir padengti blizgia glazūra.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/cake-pops/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20231028_080825.jpg" alt="Cake pops" loading="lazy"></div><span class="pc-n">08 / 10</span><div class="pc-cap"><h3>Cake pops</h3><p>Skanėstai ant pagaliukų — šventės stalo puošmena.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/specializuoti-desertai/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/signal-2024-01-23-20-28-27-521-2.jpg" alt="Specializuoti desertai" loading="lazy"></div><span class="pc-n">09 / 10</span><div class="pc-cap"><h3>Specializuoti desertai</h3><p>Pagal Jūsų asmeninius poreikius ir mitybos ypatumus.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <a class="pc" href="kategorija/kaledos/"><div class="pc-ph"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20231118_093334.jpg" alt="Šventinis asortimentas" loading="lazy"></div><span class="pc-n">10 / 10</span><div class="pc-cap"><h3>Šventinis asortimentas</h3><p>Kalėdiniai desertai ir dovanos artimiesiems.</p><span class="pc-go">Plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></div></a>
-      <div style="flex:none;width:var(--pad)"></div>
-    </div>
-    <div class="prod-bar wrap"><span id="pcount">01</span><div class="prod-prog"><i id="pprog"></i></div><span>10</span><div class="prod-nav"><button type="button" id="pprev" aria-label="Ankstesni"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 8H1M7 2L1 8l6 6"/></svg></button><button type="button" id="pnext" aria-label="Kiti"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></button></div></div>
+<section class="sec wrap" id="produktai">
+  <div class="sec-head">
+    <div><h2>Mūsų produktai</h2></div>
+    <p>Visi desertai gaminami tik iš aukščiausios kokybės natūralių ingredientų. Nuolat kuriame ir sekame pasaulines konditerijos tendencijas.</p>
   </div>
+  <div class="pc-grid">
+    <a class="pc" href="kategorija/tortai/"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230722_105428.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Tortai</h3><p>Individualaus dizaino ir skonio proginiai tortai.</p></div></a>
+    <a class="pc" href="kategorija/macarons/"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/received_10790935432960101000.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Macarons</h3><p>Mažiau cukraus, belgiškas šokoladas, prancūziškos vaisių tyrės.</p></div></a>
+    <a class="pc" href="kategorija/individualus-desertai/"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20231115_115923.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Individualūs desertai</h3><p>Prancūziški putėsiniai pyragaičiai — lyg maži tortai.</p></div></a>
+    <a class="pc" href="kategorija/keksiukai/"><img src="https://nuogneskanu.lt/wp-content/uploads/2025/06/IMG-37d50ec9fe0509cff2072f156020f24c-V-768x1024-1.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Keksiukai</h3><p>Žaismingi ir beprotiškai skanūs — bet kuriai progai.</p></div></a>
+    <a class="pc" href="kategorija/sausainiai/"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/signal-2024-01-23-20-28-27-5211000.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Sausainiai</h3><p>Keto sausainiai be kvietinių miltų ir be cukraus.</p></div></a>
+    <a class="pc" href="kategorija/graikiski-desertai/"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20231216_145734.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Graikiški desertai</h3><p>Tradiciniai receptai, kuriuos išpildo ilgus metus Graikijoje dirbusi mūsų konditerė.</p></div></a>
+    <a class="pc" href="kategorija/tortai/"><img src="https://nuogneskanu.lt/wp-content/uploads/2025/06/IMG_20240503_102359-1.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Putėsiniai tortai</h3><p>Sluoksniuoti, užšaldyti ir padengti blizgia glazūra.</p></div></a>
+    <a class="pc" href="kategorija/cake-pops/"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20231028_080825.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Cake pops</h3><p>Skanėstai ant pagaliukų — šventės stalo puošmena.</p></div></a>
+    <a class="pc" href="kategorija/specializuoti-desertai/"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/signal-2024-01-23-20-28-27-521-2.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Specializuoti desertai</h3><p>Pagal Jūsų asmeninius poreikius ir mitybos ypatumus.</p></div></a>
+    <a class="pc" href="kategorija/kaledos/"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20231118_093334.jpg" alt="" loading="lazy"><div class="pc-cap"><h3>Šventinis asortimentas</h3><p>Kalėdiniai desertai ir dovanos artimiesiems.</p></div></a>
+  </div>
+  <div class="more-row"><a class="btn btn-line" href="kategorija/desertai/">Visi desertai</a></div>
 </section>
+
 <!-- GALLERY -->
-<section class="hgal" id="galerija">
-  <div class="hgal-pin">
-    <div class="hgal-head wrap" style="width:100%">
-      <div><span class="eyebrow">Iš mūsų virtuvės</span><h2 class="split">Kiekvienas — <em>vienetinis.</em></h2></div>
-      <div class="hgal-count"><span id="gcount">01</span> / 10</div>
-    </div>
-    <div class="hgal-track" id="gtrack">
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/1-62.jpg" alt="" loading="lazy"><figcaption>01</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230718_112045.jpg" alt="" loading="lazy"><figcaption>02</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2025/06/IMG_20240330_075259-700x933-1.jpg" alt="" loading="lazy"><figcaption>03</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230615_123035.jpg" alt="" loading="lazy"><figcaption>04</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/1-73.jpg" alt="" loading="lazy"><figcaption>05</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2025/06/IMG-57ca040523818c3d3bc20491be7adf4f-V-700x933-2.jpg" alt="" loading="lazy"><figcaption>06</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230610_094448.jpg" alt="" loading="lazy"><figcaption>07</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/279171862_5324244157588631_8416874502873116492_n.jpg" alt="" loading="lazy"><figcaption>08</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/313074226_563567812440078_6433870690514888721_n.jpg" alt="" loading="lazy"><figcaption>09</figcaption></figure>
-      <figure class="gi"><img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/332665227_5815117528602213_2237676868312394861_n.jpg" alt="" loading="lazy"><figcaption>10</figcaption></figure>
-      <div style="flex:none;width:var(--pad)"></div>
-    </div>
+<section class="sec wrap sec-line" id="galerija">
+  <div class="sec-head">
+    <div><h2>Kiekvienas — vienetinis.</h2></div>
+  </div>
+  <div class="gal">
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/1-62.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230718_112045.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2025/06/IMG_20240330_075259-700x933-1.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230615_123035.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/1-73.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2025/06/IMG-57ca040523818c3d3bc20491be7adf4f-V-700x933-2.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/IMG_20230610_094448.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/279171862_5324244157588631_8416874502873116492_n.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2024/03/313074226_563567812440078_6433870690514888721_n.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="https://nuogneskanu.lt/wp-content/uploads/2024/02/332665227_5815117528602213_2237676868312394861_n.jpg" alt="" loading="lazy"></figure>
   </div>
 </section>
 
 <!-- OCCASIONS -->
-<section class="sec dark occ" id="progos">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="eyebrow">Desertai visoms progoms</span><h2 class="split">Jūsų šventės stalas — <em>stebuklingas.</em></h2></div>
-      <p data-rv>Mūsų misija — kad visi desertai derėtų ir būtų Jūsų šventės dekoro dalis, o valgymo metu aplankytų skonis, apie kurį taip ilgai svajojote.</p>
-    </div>
+<section class="sec wrap sec-line" id="progos">
+  <div class="sec-head">
+    <div><h2>Jūsų šventės stalas — stebuklingas.</h2></div>
+    <p>Mūsų misija — kad visi desertai derėtų ir būtų Jūsų šventės dekoro dalis, o valgymo metu aplankytų skonis, apie kurį taip ilgai svajojote.</p>
   </div>
-  <div class="occ-rows">
-    <div class="occ-row" data-dir="-1">
-      <a href="sventes/#gimtadieniai">Gimtadieniai</a><a href="sventes/#vaiku-gimtadieniai">Vaikų gimtadieniai</a><a href="vestuves/">Vestuvės</a><a href="sventes/#krikstynos">Krikštynos</a><a href="sventes/#baby-shower">Lyties atskleidimo šventė</a><a href="sventes/#gimtadieniai">Gimtadieniai</a><a href="vestuves/">Vestuvės</a>
-    </div>
-    <div class="occ-row" data-dir="1">
-      <a href="kategorija/kaledos/">Kalėdos</a><a href="sventes/#velykos">Velykos</a><a href="sventes/#valentino-diena">Valentino diena</a><a href="sventes/#mamos-diena">Mamos diena</a><a href="sventes/#tevo-diena">Tėvo diena</a><a href="sventes/#helovynas">Helovynas</a><a href="kategorija/kaledos/">Kalėdos</a>
-    </div>
+  <div class="occ-links">
+    <a href="sventes/#gimtadieniai">Gimtadieniai</a><a href="sventes/#vaiku-gimtadieniai">Vaikų gimtadieniai</a><a href="vestuves/">Vestuvės</a><a href="sventes/#krikstynos">Krikštynos</a><a href="sventes/#baby-shower">Lyties atskleidimo šventė</a><a href="kategorija/kaledos/">Kalėdos</a><a href="sventes/#velykos">Velykos</a><a href="sventes/#valentino-diena">Valentino diena</a><a href="sventes/#mamos-diena">Mamos diena</a><a href="sventes/#tevo-diena">Tėvo diena</a><a href="sventes/#helovynas">Helovynas</a>
   </div>
-  <div class="wrap occ-cards">
-    <a class="occ-card" href="sventes/" data-rv><div><h3>Šventės</h3><p>Gimtadieniai, krikštynos ir kitos progos — saldus stalas, kuris derės prie dekoro.</p></div><span class="lnk">Skaityti plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></a>
-    <a class="occ-card" href="vestuves/" data-rv><div><h3><em>Vestuvės</em></h3><p>Vestuviniai tortai ir saldaus stalo desertai Jūsų ypatingai dienai.</p></div><span class="lnk">Skaityti plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></a>
-    <a class="occ-card" href="verslui/" data-rv><div><h3>Verslui</h3><p>Saldūs sprendimai Jūsų įmonės renginiams ir klientams.</p></div><span class="lnk">Skaityti plačiau <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h14M9 2l6 6-6 6"/></svg></span></a>
+  <div class="occ-cards">
+    <a class="occ-card" href="sventes/"><div><h3>Šventės</h3><p>Gimtadieniai, krikštynos ir kitos progos — saldus stalas, kuris derės prie dekoro.</p></div><span class="lnk">Skaityti plačiau</span></a>
+    <a class="occ-card" href="vestuves/"><div><h3>Vestuvės</h3><p>Vestuviniai tortai ir saldaus stalo desertai Jūsų ypatingai dienai.</p></div><span class="lnk">Skaityti plačiau</span></a>
+    <a class="occ-card" href="verslui/"><div><h3>Verslui</h3><p>Saldūs sprendimai Jūsų įmonės renginiams ir klientams.</p></div><span class="lnk">Skaityti plačiau</span></a>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section class="sec wrap about" id="apie">
+<section class="sec wrap sec-line about" id="apie">
   <div class="about-grid">
-    <div class="about-wrap">
-      <div class="about-img"><img src="https://nuogneskanu.lt/wp-content/uploads/2026/11/114-scaled1.webp" alt="Nuognē skanu šeima" loading="lazy"></div>
-      <div class="about-badge" aria-hidden="true">
-        <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text font-size="11.5" font-weight="700" letter-spacing="3.2" fill="#0e3a3f" font-family="Manrope"><textPath href="#circ">GAMINAMA SU MEILE · KRETINGA · </textPath></text></svg>
-        <b>♥</b>
-      </div>
-    </div>
+    <div class="about-img"><img src="https://nuogneskanu.lt/wp-content/uploads/2026/11/114-scaled1.webp" alt="Nuognē skanu šeima" loading="lazy"></div>
     <div>
-      <span class="eyebrow">Apie mus</span>
-      <h2 class="split">Desertai, gaminami <em>su meile.</em></h2>
-      <p data-rv><strong>Nuognē skanu</strong> — šeimos desertinė su žemaitišku ir graikišku akcentu. Pas mus galite paragauti įvairiausių desertų, pagamintų vietoje tik iš aukščiausios kokybės ingredientų, ir gardžios, specialiai mums skrudintos kavos.</p>
+      <h2>Desertai, gaminami su meile.</h2>
+      <p><strong>Nuognē skanu</strong> — šeimos desertinė su žemaitišku ir graikišku akcentu. Pas mus galite paragauti įvairiausių desertų, pagamintų vietoje tik iš aukščiausios kokybės ingredientų, ir gardžios, specialiai mums skrudintos kavos.</p>
       <div class="feats">
-        <div class="feat-i" data-rv><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10h13v4a6 6 0 01-6 6h-1a6 6 0 01-6-6v-4zM17 11h1.5a2.5 2.5 0 010 5H17M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg>Specialiai skrudinta kava</div>
-        <div class="feat-i" data-rv><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h18M5 20l14-10M14 6h5v4"/></svg>Įvažiavimo rampa</div>
-        <div class="feat-i" data-rv><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg>Žaidimų kampelis vaikams</div>
-        <div class="feat-i" data-rv><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg>Vystymo stalas</div>
+        <div class="feat-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10h13v4a6 6 0 01-6 6h-1a6 6 0 01-6-6v-4zM17 11h1.5a2.5 2.5 0 010 5H17M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg>Specialiai skrudinta kava</div>
+        <div class="feat-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h18M5 20l14-10M14 6h5v4"/></svg>Įvažiavimo rampa</div>
+        <div class="feat-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg>Žaidimų kampelis vaikams</div>
+        <div class="feat-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg>Vystymo stalas</div>
       </div>
-      <p data-rv>Esame šeimoms su vaikais draugiška vieta. Nuoširdžiai dėkojame, kad renkatės mus ir prisidedate prie šeimos verslo augimo!</p>
-      <div class="sign" data-rv>Su saldžiais linkėjimais, <span class="sr">Nuognē</span><span aria-hidden="true">Nuogn<span class="mac">e</span></span> skanu komanda</div>
+      <p>Esame šeimoms su vaikais draugiška vieta. Nuoširdžiai dėkojame, kad renkatės mus ir prisidedate prie šeimos verslo augimo!</p>
+      <div class="sign">Su saldžiais linkėjimais, <span class="sr">Nuognē</span><span aria-hidden="true">Nuogn<span class="mac">e</span></span> skanu komanda</div>
     </div>
   </div>
   <div class="stats">
-    <div class="stat" data-rv><b><span data-count="4.9" data-dec="1">0</span>★</b><span>Google įvertinimas</span></div>
-    <div class="stat" data-rv><b data-count="63">0</b><span>atsiliepimai Google</span></div>
-    <div class="stat" data-rv><b><span data-count="7">0</span> d.</b><span>per savaitę laukiame Jūsų</span></div>
+    <div class="stat"><b>4.9★</b><span>Google įvertinimas</span></div>
+    <div class="stat"><b>63</b><span>atsiliepimai Google</span></div>
+    <div class="stat"><b>7 d.</b><span>per savaitę laukiame Jūsų</span></div>
   </div>
 </section>
 
 <!-- REVIEWS -->
-<section class="sec rev" id="atsiliepimai">
-  <div class="wrap sec-head">
-    <div><span class="eyebrow">Atsiliepimai</span><h2 class="split">Ką apie mus kalba <em>klientai?</em></h2></div>
-    <div class="rev-badge" data-rv><b>4.9</b><div><span class="stars">★★★★★</span><small>63 atsiliepimai · Google</small></div></div>
+<section class="sec wrap sec-line" id="atsiliepimai">
+  <div class="sec-head">
+    <div><h2>Ką apie mus kalba klientai?</h2></div>
+    <div class="rev-badge"><b>4.9</b><div><span>★★★★★</span><small>63 atsiliepimai · Google</small></div></div>
   </div>
-  <div class="rev-track">
+  <div class="rev-grid">
     <article class="rcard"><blockquote>Viskas nuostabu, pradedant desertais, kava, baiginat draugiška atmosfera ir aptarnavimu. Ačiū, kad puošiat Kretingą ❤️</blockquote><footer><i>L</i><div>Laura Mitkuvienė<small>Google atsiliepimas</small></div></footer></article>
     <article class="rcard"><blockquote>Labai jauki vieta su labai skaniais desertais bei nuostabiu aptarnavimu.</blockquote><footer><i>M</i><div>Mantvydas Kasperavičius<small>Google atsiliepimas</small></div></footer></article>
     <article class="rcard"><blockquote>Fantastiškai skanus veganiškas tortas (pagal užsakymą), tikėkimės atsiras ir kasdieniam asortimente daugiau veganišku pasirinkimų, nes matant grožybes vitrinoj tai begalo vilioja viskas! 😍</blockquote><footer><i>I</i><div>Indre Gertruda Baskyte<small>Google atsiliepimas</small></div></footer></article>
     <article class="rcard"><blockquote>Labai skani kava.</blockquote><footer><i>I</i><div>Inga Savickiene<small>Google atsiliepimas</small></div></footer></article>
-    <article class="rcard" aria-hidden="true"><blockquote>Viskas nuostabu, pradedant desertais, kava, baiginat draugiška atmosfera ir aptarnavimu. Ačiū, kad puošiat Kretingą ❤️</blockquote><footer><i>L</i><div>Laura Mitkuvienė<small>Google atsiliepimas</small></div></footer></article>
-    <article class="rcard" aria-hidden="true"><blockquote>Labai jauki vieta su labai skaniais desertais bei nuostabiu aptarnavimu.</blockquote><footer><i>M</i><div>Mantvydas Kasperavičius<small>Google atsiliepimas</small></div></footer></article>
-    <article class="rcard" aria-hidden="true"><blockquote>Fantastiškai skanus veganiškas tortas (pagal užsakymą), tikėkimės atsiras ir kasdieniam asortimente daugiau veganišku pasirinkimų, nes matant grožybes vitrinoj tai begalo vilioja viskas! 😍</blockquote><footer><i>I</i><div>Indre Gertruda Baskyte<small>Google atsiliepimas</small></div></footer></article>
-    <article class="rcard" aria-hidden="true"><blockquote>Labai skani kava.</blockquote><footer><i>I</i><div>Inga Savickiene<small>Google atsiliepimas</small></div></footer></article>
   </div>
-  <div class="wrap rev-links">
-    <a class="btn btn-line btn-sm" href="https://maps.google.com/?cid=9034733087186745459" target="_blank" rel="noopener"><span>Visi atsiliepimai</span></a>
-    <a class="btn btn-fill btn-sm" href="https://search.google.com/local/writereview?placeid=ChIJ7wC1oJwl5UYRc_g77t_RYX0" target="_blank" rel="noopener"><span>Įvertinkite mus</span></a>
+  <div class="rev-links">
+    <a class="btn btn-line btn-sm" href="https://maps.google.com/?cid=9034733087186745459" target="_blank" rel="noopener">Visi atsiliepimai</a>
+    <a class="btn btn-fill btn-sm" href="https://search.google.com/local/writereview?placeid=ChIJ7wC1oJwl5UYRc_g77t_RYX0" target="_blank" rel="noopener">Įvertinkite mus</a>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="sec wrap cta" id="uzsakymas">
-  <span class="eyebrow">Individualus užsakymas</span>
-  <h2 id="ctaH" aria-label="Sukurkime Jūsų tortą">Sukurkime<br><em>Jūsų tortą</em></h2>
-  <p data-rv>Esame labai lankstūs gamyboje — galime pasiūlyti visiškai individualaus torto gamybą su Jūsų mėgstamu skoniu ir Jums patinkančiu dizainu.</p>
-  <a class="big-btn magnetic" href="uzsakymas/"><span>Užsakyti →</span></a>
+<section class="sec wrap sec-line cta" id="uzsakymas">
+  <h2>Sukurkime<br>Jūsų tortą</h2>
+  <p>Esame labai lankstūs gamyboje — galime pasiūlyti visiškai individualaus torto gamybą su Jūsų mėgstamu skoniu ir Jums patinkančiu dizainu.</p>
+  <a class="big-btn" href="uzsakymas/"><span>Užsakyti</span></a>
   <div class="contacts">
-    <a class="ct" href="tel:+37060058363" data-rv><small>Telefonas</small><b>+370 600 58 363</b></a>
-    <a class="ct" href="mailto:info@nuogneskanu.lt" data-rv><small>El. paštas</small><b>info@nuogneskanu.lt</b></a>
-    <a class="ct" href="https://maps.google.com/?cid=9034733087186745459" target="_blank" rel="noopener" data-rv><small>Adresas</small><b>Rotušės a. 16,<br>Kretinga</b></a>
-    <div class="ct" data-rv><small>Darbo laikas</small><b>I–VI 8–19<br>VII 10–17</b></div>
+    <a class="ct" href="tel:+37060058363"><small>Telefonas</small><b>+370 600 58 363</b></a>
+    <a class="ct" href="mailto:info@nuogneskanu.lt"><small>El. paštas</small><b>info@nuogneskanu.lt</b></a>
+    <a class="ct" href="https://maps.google.com/?cid=9034733087186745459" target="_blank" rel="noopener"><small>Adresas</small><b>Rotušės a. 16,<br>Kretinga</b></a>
+    <div class="ct"><small>Darbo laikas</small><b>I–VI 8–19<br>VII 10–17</b></div>
   </div>
 </section>
-</div>
 </main>
 
 <footer class="foot">
@@ -279,185 +206,25 @@
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-
-<!-- ================= PAGE MOTION ================= -->
 <script>
 (function(){
 'use strict';
-const root=document.documentElement;
-const $=(s,c)=>(c||document).querySelector(s), $$=(s,c)=>[...(c||document).querySelectorAll(s)];
-const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
-const motionOK=()=>!root.classList.contains('rm');
-const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
-const hasGsap=typeof gsap!=='undefined';
-if(hasGsap) gsap.registerPlugin(ScrollTrigger);
-
-/* ---- loader ---- */
-const loader=$('.loader'), bar=$('.loader-bar i');
-let glReady=false, winReady=false, done=false;
-function setBar(){bar.style.transform=`scaleX(${(glReady?.5:0)+(winReady?.5:.15)})`}
-function finish(){ if(done)return; done=true; bar.style.transform='scaleX(1)';
-  setTimeout(()=>{loader.classList.add('out');root.classList.add('go');setTimeout(()=>loader.remove(),1200)},motionOK()?350:0); }
-addEventListener('gl:ready',()=>{glReady=true;setBar();if(winReady)finish()});
-addEventListener('load',()=>{winReady=true;setBar();if(glReady||root.classList.contains('no-gl'))finish()});
-let seen=false;try{seen=sessionStorage.getItem('ns-seen')==='1';sessionStorage.setItem('ns-seen','1')}catch(e){}
-if(seen){loader.style.transition='none';loader.classList.add('out');finish();}
-setTimeout(finish,3500); setBar();
-
-/* ---- cart badge (cart lives in localStorage, see js/site.js) ---- */
-try{const n=(JSON.parse(localStorage.getItem('nuogne-concept-cart-v1'))||[]).length;$$('.cart-l').forEach(a=>{a.classList.toggle('has',n>0);a.querySelector('b').textContent=n})}catch(e){}
-
-/* ---- header ---- */
-const hdr=$('.hdr'), prog=$('.progress');
-let lastY=scrollY;
-/* ---- mobile menu ---- */
-$('.burger').addEventListener('click',()=>{const o=root.classList.toggle('menu-open');$('.burger').setAttribute('aria-expanded',o)});
-$$('.mnav a').forEach(a=>a.addEventListener('click',()=>root.classList.remove('menu-open')));
-
-/* ---- split headings ---- */
-$$('.split').forEach(h=>{
-  const walk=n=>{[...n.childNodes].forEach(c=>{
-    if(c.nodeType===3){const f=document.createDocumentFragment();
-      c.textContent.split(/(\s+)/).forEach(t=>{ if(!t)return; if(/^\s+$/.test(t)){f.append(' ');return}
-        const w=document.createElement('span');w.className='w';const i=document.createElement('span');i.textContent=t;w.append(i);f.append(w)});
-      c.replaceWith(f);
-    } else if(c.nodeType===1) walk(c);
-  })};
-  h.setAttribute('aria-label',h.textContent.trim()); walk(h);
-});
-
-if(hasGsap && motionOK()){
-  $$('.split').forEach(h=>gsap.from($$('.w>span',h),{yPercent:115,rotate:4,duration:1.3,ease:'expo.out',stagger:.07,scrollTrigger:{trigger:h,start:'top 85%'},onComplete:()=>h.classList.add('shown')}));
-  $$('[data-rv]').forEach(el=>gsap.from(el,{y:50,opacity:0,duration:1.2,ease:'expo.out',delay:(([...el.parentElement.children].filter(c=>c.hasAttribute('data-rv')).indexOf(el))%4)*.08,scrollTrigger:{trigger:el,start:'top 90%'}}));
-
-  /* about image clip + parallax */
-  gsap.to('.about-img',{clipPath:'inset(0% 0% 0% 0% round 22px)',ease:'none',scrollTrigger:{trigger:'.about-img',start:'top 90%',end:'top 30%',scrub:1}});
-  gsap.fromTo('.about-img img',{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.about-img',start:'top bottom',end:'bottom top',scrub:true}});
-
-  /* footer name: scale it so it spans the full content width */
-  {const fb=$('.foot-big');
-    const fit=()=>{if(!fb)return;const box=fb.parentElement,cs=getComputedStyle(box),w=box.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
-      fb.style.fontSize='100px';fb.style.fontSize=(100*w/fb.getBoundingClientRect().width).toFixed(2)+'px';};
-    fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);}
-  /* product showcase: its own left-right scroller (swipe, trackpad, drag, arrows) — the page keeps scrolling down normally */
-  const ptrack=$('#ptrack'), pcards=$$('.pc'), pprev=$('#pprev'), pnext=$('#pnext');
-  let praf=0;
-  const pUpdate=()=>{praf=0;
-    const max=ptrack.scrollWidth-ptrack.clientWidth, pr=max>0?ptrack.scrollLeft/max:0;
-    $('#pprog').style.transform=`scaleX(${pr})`;
-    const tr=ptrack.getBoundingClientRect(); let idx=0;
-    pcards.forEach((c,i)=>{const r=c.getBoundingClientRect(); if(r.left<tr.left+tr.width*.6) idx=i;
-      // parallax: photo drifts against the scroll direction
-      const k=((r.left+r.width/2)-(tr.left+tr.width/2))/tr.width; c.querySelector('.pc-ph img').style.transform=`translateX(${(-k*7).toFixed(2)}%)`;});
-    $('#pcount').textContent=String(pr>.995?10:idx+1).padStart(2,'0');
-    pprev.disabled=ptrack.scrollLeft<4; pnext.disabled=ptrack.scrollLeft>max-4;};
-  ptrack.addEventListener('scroll',()=>{if(!praf)praf=requestAnimationFrame(pUpdate)},{passive:true});
-  addEventListener('resize',pUpdate); pUpdate();
-  const pStep=()=>pcards[0].getBoundingClientRect().width+parseFloat(getComputedStyle(ptrack).columnGap||0);
-  pprev.onclick=()=>ptrack.scrollBy({left:-pStep(),behavior:'smooth'});
-  pnext.onclick=()=>ptrack.scrollBy({left:pStep(),behavior:'smooth'});
-  ptrack.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();pnext.click()}else if(e.key==='ArrowLeft'){e.preventDefault();pprev.click()}});
-  // mouse drag-to-scroll (touch already swipes natively)
-  {let down=false,sx=0,sl=0,moved=0;
-    ptrack.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;down=true;moved=0;sx=e.clientX;sl=ptrack.scrollLeft;});
-    addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));if(moved>6){ptrack.classList.add('drag');ptrack.scrollLeft=sl-dx;}});
-    addEventListener('pointerup',()=>{if(!down)return;down=false;if(ptrack.classList.contains('drag')){const x=ptrack.scrollLeft;ptrack.classList.remove('drag');ptrack.scrollLeft=x;}});
-    ptrack.addEventListener('click',e=>{if(moved>6){e.preventDefault();moved=0}},true);
-    ptrack.addEventListener('dragstart',e=>e.preventDefault());}
-  // entrance: cards rise in as the section arrives
-  gsap.from(pcards,{y:60,opacity:0,duration:1.1,ease:'expo.out',stagger:.07,scrollTrigger:{trigger:ptrack,start:'top 80%'}});
-
-  /* horizontal gallery */
-  const track=$('#gtrack'), gsec=$('.hgal');
-  const dist=()=>Math.max(0,track.scrollWidth-innerWidth);
-  const hTween=gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:gsec,start:'top top',end:()=>'+='+dist(),pin:'.hgal-pin',scrub:1,invalidateOnRefresh:true,
-    onUpdate:s=>{$('#gcount').textContent=String(Math.min(10,1+Math.floor(s.progress*10))).padStart(2,'0')}}});
-  $$('.gi img').forEach(img=>gsap.fromTo(img,{xPercent:-6},{xPercent:6,ease:'none',scrollTrigger:{trigger:img.parentElement,containerAnimation:hTween,start:'left right',end:'right left',scrub:true}}));
-
-  /* occasion rows */
-  $$('.occ-row').forEach(r=>{const d=+r.dataset.dir;
-    gsap.fromTo(r,{x:()=>d<0?0:-(r.scrollWidth-innerWidth)},{x:()=>d<0?-(r.scrollWidth-innerWidth):0,ease:'none',scrollTrigger:{trigger:'.occ-rows',start:'top bottom',end:'bottom top',scrub:1,invalidateOnRefresh:true}})});
-
-  /* CTA letters */
-  const ch=$('#ctaH');
-  const wrapChars=n=>{[...n.childNodes].forEach(c=>{ if(c.nodeType===3){const f=document.createDocumentFragment();
-      [...c.textContent].forEach(l=>{const s=document.createElement('span');s.className='ch';s.textContent=l===' '?' ':l;f.append(s)});c.replaceWith(f)}
-    else if(c.nodeType===1&&c.tagName!=='BR') wrapChars(c)})};
-  wrapChars(ch);
-  gsap.from($$('.ch',ch),{yPercent:60,opacity:0,rotateX:-80,stagger:.03,ease:'power3.out',scrollTrigger:{trigger:ch,start:'top 90%',end:'top 40%',scrub:1}});
-
-  /* stats count-up */
-  $$('[data-count]').forEach(el=>{const to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),o={v:0};
-    ScrollTrigger.create({trigger:el,start:'top 90%',once:true,onEnter:()=>gsap.to(o,{v:to,duration:2,ease:'expo.out',onUpdate:()=>el.textContent=o.v.toFixed(dec)})})});
-} else {
-  $$('[data-count]').forEach(el=>el.textContent=el.dataset.count);
-  const ab=$('.about-img'); if(ab) ab.style.clipPath='none';
-}
-
-/* ---- story steps ---- */
-const story=$('#story'), steps=$$('.step'), stepsEl=$('.steps'), tag=$('.layer-tag');
-let curStep=-1;
-function storyUpdate(){
-  const r=story.getBoundingClientRect(), p=clamp(-r.top/(r.height-innerHeight),0,1);
-  stepsEl.style.setProperty('--sp',p.toFixed(3));
-  const s=p<.76?Math.min(3,Math.floor(p/.19)):4;
-  if(s!==curStep){curStep=s;steps.forEach((el,i)=>el.classList.toggle('on',i===s));tag.textContent='0'+(s+1)}
-}
-
-/* ---- marquee (velocity) ---- */
-const mq=$('.marquee-track'); let mx=0, vel=0, prevY=scrollY;
-
-/* ---- tilt cards ---- */
-if(fine) $$('.tilt-stage').forEach(st=>{const c=$('.tilt',st);
-  st.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||!motionOK())return;const r=c.getBoundingClientRect(),x=clamp((e.clientX-r.left)/r.width,-.2,1.2),y=clamp((e.clientY-r.top)/r.height,-.2,1.2);
-    c.classList.add('live');c.style.setProperty('--ry',((x-.5)*16).toFixed(2)+'deg');c.style.setProperty('--rx',((.5-y)*14).toFixed(2)+'deg');c.style.setProperty('--gx',(x*100)+'%');c.style.setProperty('--gy',(y*100)+'%')},{passive:true});
-  st.addEventListener('pointerleave',()=>{c.classList.remove('live');['--rx','--ry','--gx','--gy'].forEach(p=>c.style.removeProperty(p))})});
-
-/* ---- spotlight cards ---- */
-$$('.occ-card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
-
-/* ---- magnetic ---- */
-if(fine) $$('.magnetic').forEach(b=>{const inner=b.firstElementChild;
-  b.addEventListener('pointermove',e=>{if(!motionOK())return;const r=b.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);
-    b.style.transition='transform .15s linear';b.style.transform=`translate(${dx*.25}px,${dy*.3}px)`;if(inner){inner.style.transition='transform .15s linear';inner.style.transform=`translate(${dx*.12}px,${dy*.12}px)`}});
-  b.addEventListener('pointerleave',()=>{b.style.transition='transform .8s cubic-bezier(.3,1.55,.5,1)';b.style.transform='';if(inner){inner.style.transition='transform .8s cubic-bezier(.3,1.55,.5,1)';inner.style.transform=''}})});
-
-/* ---- cursor preview list ---- */
-const pv=$('.preview'), rows=$$('.prow');
-rows.forEach((r,i)=>{const im=new Image();im.src=r.dataset.img;im.alt='';im.loading='lazy';pv.append(im);r._im=im;
-  const th=new Image();th.className='th';th.src=r.dataset.img;th.alt='';th.loading='lazy';$('a',r).append(th)});
-let px=innerWidth/2,py=innerHeight/2,tx=px,ty=py,pvOn=false;
-if(fine) rows.forEach(r=>{
-  r.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;$$('img',pv).forEach(i=>i.classList.toggle('on',i===r._im));if(!pvOn){px=e.clientX;py=e.clientY}pv.classList.add('on');pvOn=true});
-  r.addEventListener('pointerleave',e=>{const to=e.relatedTarget;if(!to||!to.closest||!to.closest('.prow')){pv.classList.remove('on');pvOn=false}});
-});
-addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY},{passive:true});
-
-/* ---- the one loop ---- */
-function tick(){
-  const y=scrollY, dy=y-prevY; prevY=y; vel+=(dy-vel)*.12;
-  // header
-  hdr.classList.toggle('scrolled',y>40);
-  if(Math.abs(y-lastY)>6){hdr.classList.toggle('hide',y>lastY&&y>innerHeight*.8&&!root.classList.contains('menu-open'));lastY=y}
-  prog.style.setProperty('--p',(y/Math.max(1,document.documentElement.scrollHeight-innerHeight)).toFixed(4));
-  storyUpdate();
-  // marquee
-  if(motionOK()){mx-=(.6+Math.abs(vel)*.35)*(vel<-.5?-1:1);const half=mq.scrollWidth/2;if(mx<=-half)mx+=half;if(mx>0)mx-=half;mq.style.transform=`translate3d(${mx}px,0,0)`}
-  // preview
-  if(pvOn){const ox=px;px+=(tx-px)*.14;py+=(ty-py)*.14;const rot=clamp((px-ox)*.6,-12,12);pv.style.transform=`translate(${px-150}px,${py-187}px) rotate(${rot}deg)`}
-  requestAnimationFrame(tick);
-}
-requestAnimationFrame(tick);
-addEventListener('load',()=>hasGsap&&ScrollTrigger.refresh());
+var root=document.documentElement, $=function(s){return document.querySelector(s)}, $$=function(s){return [].slice.call(document.querySelectorAll(s))};
+/* cart count (the cart lives in localStorage, see js/site.js) */
+try{var n=(JSON.parse(localStorage.getItem('nuogne-concept-cart-v1'))||[]).length;$$('.cart-l b').forEach(function(b){b.textContent=n})}catch(e){}
+/* mobile menu */
+var burger=$('.burger');
+burger.addEventListener('click',function(){var o=root.classList.toggle('menu-open');burger.setAttribute('aria-expanded',o)});
+$$('.mnav a').forEach(function(a){a.addEventListener('click',function(){root.classList.remove('menu-open');burger.setAttribute('aria-expanded','false')})});
+/* preloader (first visit only, under 1 s) then the headline reveal */
+var shown=false;
+function show(){if(shown)return;shown=true;root.classList.add('ready');var l=$('.loader');if(l)setTimeout(function(){l.remove()},600);setTimeout(function(){root.classList.add('revealed')},1400)}
+if(root.classList.contains('seen')||root.classList.contains('rm'))show();
+else{var fontsReady=document.fonts?document.fonts.ready:Promise.resolve();
+  Promise.all([fontsReady,new Promise(function(r){setTimeout(r,650)})]).then(show);
+  setTimeout(show,950);}
 })();
 </script>
 
-<!-- ================= 3D SCENE ================= -->
-<script type="importmap">
-{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
-</script>
-<script type="module" src="cake3d.js"></script>
 </body>
 </html>
